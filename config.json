@@ -1,0 +1,37 @@
+{
+  "process_hint": "Subnautica2",
+  "include_parents": [
+    "UWEWorldPopResourceBaseActor",
+    "BP_SN2DynamicResourceDestructibleParent_C",
+    "BP_BasePickupItem_C"
+  ],
+  "include": [],
+  "exclude": [
+    "Proxy",
+    "DataStorage",
+    "Spawner",
+    "Manager"
+  ],
+  "show_deposits": true,
+  "show_nodes": true,
+  "show_pickups": true,
+  "max_distance_m": 300,
+  "nearest_count": 10,
+  "scan_interval_s": 1.5,
+  "colors": {
+    "Titanium": "#c8c8c8",
+    "Copper": "#ff8c3a",
+    "Quartz": "#9fe7ff",
+    "Gold": "#ffd700",
+    "Silver": "#f0f0f0",
+    "Lithium": "#b28cff",
+    "Lead": "#9a9ab5",
+    "Sulfur": "#f4f442",
+    "Salt": "#ffffff",
+    "Celestine": "#6fb6ff",
+    "Fulgurite": "#ff6ad5",
+    "Medigel": "#ff5a5a",
+    "Rotsac": "#a0ff5a",
+    "Default": "#39ff88"
+  }
+}
